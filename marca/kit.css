@@ -1,0 +1,32 @@
+/* kit da marca: animações dos componentes do manual */
+svg.kit{display:block;width:100%;height:auto}
+svg.kit text{font-variant-numeric:lining-nums}
+svg.kit .kmod{transform-box:fill-box;transform-origin:50% 50%}
+svg.kit .kmod.flip{animation:kflip 1.1s cubic-bezier(.65,0,.35,1)}
+@keyframes kflip{0%{transform:rotate(0)}100%{transform:rotate(90deg)}}
+svg.kit .kdraw{stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1) .2s}
+svg.kit.kin .kdraw{stroke-dashoffset:0}
+svg.kit .kfill{opacity:0;transition:opacity 1.2s ease .8s}svg.kit.kin .kfill{opacity:.35}
+svg.kit .kpop{transform-box:fill-box;transform-origin:50% 50%;transform:scale(0);transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+svg.kit.kin .kpop{transform:scale(1)}
+svg.kit.kin .kpop:nth-of-type(2n){transition-delay:.1s}svg.kit.kin .kpop:nth-of-type(3n){transition-delay:.2s}
+svg.kit .kbar{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1) .2s}
+svg.kit.kin .kbar{transform:scaleX(1)}
+svg.kit .kring{stroke-dasharray:0 1;transition:stroke-dasharray 1.6s cubic-bezier(.2,.7,.2,1) .2s}
+svg.kit.kin .kring{stroke-dasharray:var(--p) 1}
+svg.kit .kshape{transform-box:fill-box;transform-origin:50% 50%;transform:scale(.4);opacity:0;transition:transform 1s cubic-bezier(.3,1.3,.5,1),opacity .6s}
+svg.kit.kin .kshape{transform:scale(1);opacity:1}
+svg.kit .kfloat{animation:kfloat 6s ease-in-out infinite}
+@keyframes kfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){svg.kit *{animation:none!important;transition:none!important}svg.kit .kdraw{stroke-dashoffset:0}svg.kit .kpop,svg.kit .kbar,svg.kit .kshape{transform:none;opacity:1}svg.kit .kring{stroke-dasharray:var(--p) 1}}
+/* faixas do kit nas páginas */
+.kitband{position:relative}
+.kitrow{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(28px,4vw,48px)}
+.kitrow figure{margin:0;background:#FAF8F3;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -48px rgba(17,17,16,.5)}
+.kitrow figure.aura-f{background:none}
+.kitrow figcaption{padding:12px 16px 16px;font-size:.82rem;color:#6f6b63;line-height:1.45}
+.kitrow figcaption b{display:block;color:#111110;font-weight:600;font-size:.9rem;margin-bottom:2px}
+.kithead{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,4vw,64px);align-items:end}
+.kithead p{margin:0;max-width:48ch}
+.dk .kitrow figure{box-shadow:none}
+@media (max-width:860px){.kitrow{grid-template-columns:1fr}.kithead{grid-template-columns:1fr}}

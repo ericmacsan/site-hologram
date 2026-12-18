@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>One · Tudo em um · por hologram</title>
+<meta name="description" content="One, por hologram: branding, vendas e marketing com uma equipe e um contrato. O halo e o belt numa linha só.">
+<meta name="theme-color" content="#F2F0EB">
+<link rel="icon" href="marca/logos/one-simbolo-preto.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="marca/casa.css">
+<link rel="stylesheet" href="marca/kit.css">
+<link rel="stylesheet" href="marca/familia.css">
+<style>
+body{--c:var(--one);--c-c:var(--one-c);--c-p:var(--one-p)}
+:focus-visible{outline-color:var(--one-p)}
+::selection{background:var(--one)}
+.brand{gap:8px;align-items:flex-end}
+.brand img{height:26px}
+.brand small{font-size:.74rem;color:var(--muted);margin-bottom:1px}
+.nav .links{margin-left:auto}
+.nav .btn-dark .chip{background:var(--one)}
+.btn-dark .chip{background:var(--one)}
+.h1s{font-weight:300;font-size:clamp(2.7rem,6.4vw,5.4rem);letter-spacing:-.04em;line-height:1}
+.hero-one .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+@media (max-width:900px){.hero-one .grid{grid-template-columns:1fr}}
+.hero-one .lead{max-width:42ch}
+.hero-one .cta-row{margin-top:32px}
+.pill1{display:inline-flex;align-items:center;gap:10px;border-radius:999px;background:#fff;border:1px solid var(--line);padding:7px 14px 7px 8px;font-size:.84rem}
+.pill1 img{height:16px;width:auto}
+.pill1 b{font-weight:600}
+.art .orbit{position:absolute;left:4%;bottom:6%;width:30%;aspect-ratio:1/1}
+/* o que entra */
+.entra{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch}
+@media (max-width:900px){.entra{grid-template-columns:1fr}}
+.col{border-radius:26px;padding:clamp(22px,3vw,36px);position:relative;overflow:hidden}
+.col::after{content:"";position:absolute;inset:0;background:var(--grao);opacity:.14;mix-blend-mode:multiply;pointer-events:none}
+.col > *{position:relative;z-index:1}
+.col.halo{background:var(--halo-c)} .col.belt{background:var(--belt-c)}
+.col img.lg{height:38px;width:auto}
+.col .rot{margin-top:10px;display:block}
+.col.halo .rot{color:var(--halo-p)} .col.belt .rot{color:var(--belt-p)}
+.col ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:0}
+.col li{padding:12px 0;border-top:1px solid var(--line);display:grid;gap:2px}
+.col li b{font-weight:600;font-size:1rem}
+.col li span{font-size:.92rem;color:var(--ink-2);line-height:1.45}
+.col .more{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;text-decoration:none}
+.plus{display:grid;place-items:center;gap:10px;padding:10px;text-align:center}
+.plus .eq{width:84px;height:84px;border-radius:50%;background:var(--one);display:grid;place-items:center;position:relative;overflow:hidden}
+.plus .eq::after{content:"";position:absolute;inset:0;background:var(--grao);opacity:.3;mix-blend-mode:multiply}
+.plus .eq img{width:58%;position:relative;z-index:1}
+.plus p{margin:0;font-size:.88rem;color:var(--ink-2);max-width:16ch}
+/* a linha inteira */
+.linha{position:relative;margin-top:clamp(40px,5vw,64px)}
+.linha ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;position:relative}
+.linha ol::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line-2)}
+.linha li{position:relative;padding-top:34px}
+.linha li::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--pt);border:3px solid var(--pedra);box-shadow:0 0 0 1px var(--line-2)}
+.linha li.h{--pt:var(--halo)} .linha li.b{--pt:var(--belt)} .linha li.o{--pt:var(--one)}
+.linha .who{font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.linha h3{font-size:1.12rem;font-weight:600;margin:6px 0 8px;letter-spacing:-.01em}
+.linha p{margin:0;font-size:.92rem;color:var(--ink-2);line-height:1.45}
+@media (max-width:980px){.linha ol{grid-template-columns:1fr 1fr 1fr;row-gap:30px}.linha ol::before{display:none}}
+@media (max-width:560px){.linha ol{grid-template-columns:1fr}}
+.fonte{margin-top:28px}
+/* para quem */
+.pq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
+@media (max-width:900px){.pq{grid-template-columns:1fr}}
+.pq .cards{display:grid;gap:10px}
+.pq .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:28px 1fr;gap:12px}
+.pq .card .k{font-family:var(--f-marca);font-weight:700;color:var(--one-p)}
+.pq .card p{margin:0}
+@media (max-width:1060px){.nav .btn-sm{margin-left:auto}}
+</style>
+</head>
+<body>
+
+<div class="casa"><div class="in">
+  <a class="hg" href="index.html" aria-label="hologram, início"><img src="marca/logos/hologram-assinatura-branco.svg" alt="hologram"></a>
+  <span class="sep" aria-hidden="true"></span>
+  <nav class="fam" aria-label="Serviços da hologram">
+    <a href="halo.html"><i class="dot halo"></i><span class="nm">halo</span></a>
+    <a href="belt.html"><i class="dot belt"></i><span class="nm">belt</span></a>
+    <a href="one.html" aria-current="page"><i class="dot one"></i><span class="nm">One</span></a>
+  </nav>
+  <span class="end">Branding, vendas e marketing para a saúde</span>
+</div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="One, início"><img src="marca/logos/one-logo-preto.svg" alt="One"><small>por hologram</small></a>
+    <nav class="links" aria-label="Seções">
+      <a href="#entra">O que entra</a>
+      <a href="#linha">Como funciona</a>
+      <a href="#para-quem">Para quem</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="btn btn-dark btn-sm" href="#convite"><span class="l">Conversar</span><span class="chip"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+  </div>
+  <span class="prog" aria-hidden="true"></span>
+</header>
+
+<main id="topo">
+<!-- ABERTURA -->
+<section class="hero hero-one" aria-labelledby="h-hero">
+  <div class="wrap grid">
+    <div>
+      <span class="pill1"><span class="dot one"></span><b>One</b> Tudo em um · Branding + Vendas + Marketing</span>
+      <h1 id="h-hero" class="h1s" style="margin-top:26px">Marca e venda. <span class="ser">Com uma equipe só.</span></h1>
+      <p class="lead">O One junta o halo e o belt num contrato só: posicionamento, conteúdo, atendimento e vendas, com a mesma equipe olhando para a mesma meta.</p>
+      <div class="cta-row">
+        <a class="btn btn-dark" href="#convite">Agendar a conversa<span class="chip"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="btn btn-ghost" href="#entra">Ver o que entra</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="aura" style="background-image:url(marca/img/aura-one.jpg)"></div>
+      <figure class="frame" style="margin:0"><img src="marca/img/foto-one.jpg" alt=""><figcaption>Consultório</figcaption></figure>
+      <div class="gq"><img src="marca/ilustra/armilar-giz.svg" alt=""></div>
+      <div class="comp"><div class="t"><span class="dot one"></span>Uma equipe</div>
+        <div class="row"><span class="dot halo"></span>Marca e conteúdo<span class="ok"><svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#111110" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3L13 5"/></svg></span></div>
+        <div class="row"><span class="dot belt"></span>Atendimento e vendas<span class="ok"><svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#111110" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3L13 5"/></svg></span></div>
+        <div class="row"><span class="dot one"></span>Um contrato<span class="ok"><svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="#111110" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3L13 5"/></svg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 POR QUE UM SÓ -->
+<section class="sec manifesto" aria-labelledby="h-man" style="padding-top:clamp(40px,6vw,80px)">
+  <div class="wrap">
+    <div class="sec-head"><span class="rot"><b>01</b> · Por que um só</span><span class="rot">Tudo em um</span></div>
+    <h2 id="h-man" class="h2 lit"><span data-c="halo">O conteúdo promete.</span> <span data-c="belt">O atendimento cumpre.</span> Quando marca e venda saem da mesma equipe, <span data-c="one">o que o paciente vê no seu perfil é o que ele encontra no WhatsApp e na consulta.</span></h2>
+  </div>
+</section>
+
+<!-- 02 O QUE ENTRA -->
+<section class="sec" id="entra" aria-labelledby="h-entra" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="rot"><b>02</b> · O que entra</span><span class="rot">halo + belt</span></div>
+    <h2 id="h-entra" class="h2" style="margin-bottom:clamp(30px,4vw,52px);max-width:22ch">Tudo do halo. Tudo do belt. <span class="ser">Num contrato só.</span></h2>
+    <div class="entra">
+      <div class="col halo rv">
+        <img class="lg" src="marca/logos/halo-logo-preto.svg" alt="halo"><span class="rot">Branding · ser visto</span>
+        <ul>
+          <li><b>Posicionamento e oferta</b><span>O tema que é só seu, o tom de voz e uma oferta que o paciente entende de primeira.</span></li>
+          <li><b>Branding</b><span>Identidade visual e verbal para o consultório ser reconhecido em qualquer canal.</span></li>
+          <li><b>Roteiro, produção e stories</b><span>Direção, fotografia, vídeo e edição, e presença diária para o paciente acompanhar a sua rotina.</span></li>
+          <li><b>Régua de conteúdos</b><span>Oito frentes no calendário do mês, do fundador influencer ao informativo.</span></li>
+        </ul>
+        <a class="more" href="halo.html">Ver o halo <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+      <div class="plus" aria-hidden="true"><div class="eq"><img src="marca/logos/one-simbolo-preto.svg" alt=""></div><p>uma equipe, um ponto de contato</p></div>
+      <div class="col belt rv">
+        <img class="lg" src="marca/logos/belt-logo-preto.svg" alt="belt"><span class="rot">Vendas + Marketing · ser escolhido</span>
+        <ul>
+          <li><b>Assessoria de vendas</b><span>Time que atende em minutos, faz o follow-up e conduz o paciente até a consulta marcada.</span></li>
+          <li><b>Resposta 24 horas</b><span>A IA responde no WhatsApp e oferece horário. Pergunta de saúde vai para uma pessoa.</span></li>
+          <li><b>CRM e retorno</b><span>Funil de pacientes, retomada do orçamento e mensagens para quem já é paciente e autorizou.</span></li>
+          <li><b>Central de Resultados</b><span>Os números saem do sistema. Reunião de resultado todo mês, com meta e comitê.</span></li>
+        </ul>
+        <a class="more" href="belt.html">Ver o belt <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 A LINHA INTEIRA -->
+<section class="sec casa-arq" id="linha" aria-labelledby="h-linha">
+  <div class="wrap">
+    <div class="sec-head"><span class="rot"><b>03</b> · Como funciona</span><span class="rot">Do primeiro olhar à consulta</span></div>
+    <h2 id="h-linha" class="h2" style="max-width:20ch">A linha inteira, <span class="ser">com a mesma equipe.</span></h2>
+    <div class="linha">
+      <ol>
+        <li class="h rv"><span class="who">halo</span><h3>Inspeção</h3><p>Um mês dentro do seu consultório: o que você faz de melhor, como você fala e o que o paciente pergunta.</p></li>
+        <li class="b rv"><span class="who">belt</span><h3>Diagnóstico</h3><p>O mapa da agenda: onde o paciente entra, onde escapa e quanto isso vale.</p></li>
+        <li class="h rv"><span class="who">halo</span><h3>Posicionamento</h3><p>O ponto onde uma mudança pequena move a percepção inteira. É ali que o plano começa.</p></li>
+        <li class="o rv"><span class="who">One</span><h3>Engrenagem</h3><p>Linha editorial, calendário e estúdio de um lado; integração, roteiro de atendimento e ponto de partida medido do outro.</p></li>
+        <li class="b rv"><span class="who">belt</span><h3>Operação</h3><p>O conteúdo atrai; o time atende, agenda, confirma e retoma.</p></li>
+        <li class="o rv"><span class="who">One</span><h3>Meta e comitê</h3><p>Todo mês, o número contra o ponto de partida, com marca e vendas na mesma reunião.</p></li>
+      </ol>
+    </div>
+    <p class="note fonte">As etapas são as do método do halo (Inspeção, Posicionamento, Engrenagem) e as do belt (Diagnóstico, Implantação, Operação, Resultado), numa linha só.</p>
+  </div>
+</section>
+
+<!-- 04 PARA QUEM -->
+<!-- KIT: painel -->
+<section class="sec kitband" aria-labelledby="h-painel" style="padding-top:0">
+  <div class="wrap">
+    <div class="kithead">
+      <h2 id="h-painel" class="h2">Um relatório <span class="ser">para as duas frentes.</span></h2>
+      <p class="body">Marca e venda na mesma reunião de resultado, com a cor de cada frente. Os números abaixo são de exemplo.</p>
+    </div>
+    <div class="kitrow">
+      <figure><svg data-kit="chart" data-c="aneis" aria-label="Gráfico de exemplo: andamento do projeto no halo, no belt e no One"></svg></figure>
+      <figure><svg data-kit="chart" data-c="dispersao" aria-label="Gráfico de exemplo: investimento por agendamentos"></svg></figure>
+      <figure><svg data-kit="fsg" data-b="one" data-cap="0" aria-label="Gravura de esfera armilar com um círculo ciano por cima"></svg></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="para-quem" aria-labelledby="h-pq">
+  <div class="wrap">
+    <div class="sec-head"><span class="rot"><b>04</b> · Para quem</span><span class="rot">Quando o One faz sentido</span></div>
+    <div class="pq">
+      <h2 id="h-pq" class="h2">Para quem quer crescer <span class="ser">sem costurar fornecedores.</span></h2>
+      <div class="cards">
+        <div class="card rv"><span class="k">01</span><p>Uma agência para a marca, outra para o anúncio, outra para o atendimento, e você no meio gerenciando todas.</p></div>
+        <div class="card rv"><span class="k">02</span><p>O conteúdo promete uma coisa e o atendimento entrega outra.</p></div>
+        <div class="card rv"><span class="k">03</span><p>Cada fornecedor com o seu número, e ninguém com o resultado.</p></div>
+        <div class="card rv"><span class="k">04</span><p>Você quer ser visto e quer a agenda cheia, e prefere uma equipe só cuidando das duas coisas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PERGUNTAS -->
+<section class="sec casa-arq" id="perguntas" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="rot"><b>05</b> · Perguntas</span><span class="rot">Respostas curtas</span></div>
+    <h2 id="h-faq" class="h2" style="margin-bottom:clamp(30px,4vw,52px)">Você tem perguntas. <span class="ser">A gente tem respostas.</span></h2>
+    <div class="faq">
+      <details><summary><span class="n">001</span>O One é o halo e o belt somados?<span class="pl" aria-hidden="true">+</span></summary><p>É o halo e o belt numa equipe e num contrato só. Quem escolhe o One nunca recebe as duas frentes como dois contratos.</p></details>
+      <details><summary><span class="n">002</span>Vou ter que aparecer?<span class="pl" aria-hidden="true">+</span></summary><p>Vai. Pessoas seguem pessoas. Mas com roteiro, direção e um estúdio montado para você gravar com agilidade. E, se preferir gravar por conta própria, a gente entra com o roteiro, a direção e a edição.</p></details>
+      <details><summary><span class="n">003</span>A IA vai falar de saúde com os meus pacientes?<span class="pl" aria-hidden="true">+</span></summary><p>Não. A IA cuida da agenda. Pergunta de saúde vai para uma pessoa.</p></details>
+      <details><summary><span class="n">004</span>E as regras do CFM?<span class="pl" aria-hidden="true">+</span></summary><p>Entram desde o começo: nada de prometer resultado, nada de sensacionalismo, e CRM e RQE sempre que a regra pede.</p></details>
+      <details><summary><span class="n">005</span>Quanto custa?<span class="pl" aria-hidden="true">+</span></summary><p>Depende do tamanho do consultório ou da clínica e de onde você quer chegar. É a primeira coisa que a gente resolve na conversa.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONVITE -->
+<section class="sec convite" id="convite" aria-labelledby="h-conv">
+  <div class="aura" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="rot">O terceiro ato</p>
+    <h2 id="h-conv" class="marca-t h1">Qual é o seu verbo?</h2>
+    <p class="lead">Conte o que você faz de melhor e onde quer chegar. Na conversa, a gente monta o One para o seu momento.</p>
+    <div class="cta-row">
+      <a class="btn btn-light" href="#convite" data-pendente="link da conversa (WhatsApp ou agenda)">Agendar a conversa<span class="chip"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+    </div>
+    <div class="three">
+      <a href="halo.html"><img src="marca/logos/halo-logo-halo.svg" alt="halo"><small>Só a marca? Branding · ser reconhecido antes de vender</small></a>
+      <a href="belt.html"><img src="marca/logos/belt-logo-belt.svg" alt="belt"><small>Só as vendas? Vendas + Marketing · pacientes agendados</small></a>
+      <a href="index.html"><img src="marca/logos/hologram-assinatura-branco.svg" alt="hologram"><small>Voltar para a casa</small></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <img class="hg" src="marca/logos/one-logo-branco.svg" alt="One" style="height:30px">
+        <p class="tag">Tudo em um: branding, vendas e marketing com uma equipe e um contrato, por hologram.</p>
+      </div>
+      <ul class="fam" aria-label="Serviços">
+        <li><a href="halo.html"><span class="dot halo"></span>halo <small>Branding</small></a></li>
+        <li><a href="belt.html"><span class="dot belt"></span>belt <small>Vendas + Marketing</small></a></li>
+        <li><a href="one.html" aria-current="page"><span class="dot one"></span>One <small>Tudo em um</small></a></li>
+      </ul>
+      <ul aria-label="Seções">
+        <li><a href="#entra">O que entra</a></li>
+        <li><a href="#linha">Como funciona</a></li>
+        <li><a href="#perguntas">Perguntas</a></li>
+        <li><a href="index.html">hologram</a></li>
+      </ul>
+    </div>
+    <div class="base"><span>© 2026 One · por hologram</span><span>halo · belt · One</span></div>
+  </div>
+</footer>
+
+<script src="marca/kit.js"></script>
+<script src="marca/casa.js"></script>
+</body>
+</html>
