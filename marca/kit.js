@@ -48,6 +48,15 @@ const CH={
    v.map((n,i)=>STAR(X(i),Y(n),i===5?11:6,i===5?C.lip:C.li)).join('')+m.map((t,i)=>CAP(X(i),258,t,C.gf,'text-anchor="middle" font-size="9"')).join('')+
    `<line x1="${X(3)}" y1="${Y(66)-10}" x2="${X(3)-50}" y2="${Y(66)-52}" stroke="${C.gf}" stroke-width=".8"/>`+IL('nautilo','tinta',X(3)-118,Y(66)-88,56)+TS(X(3)-48,Y(66)-40,13,'campanha de retorno',C.gf)+
    TS(X(5)+8,Y(96)-10,20,'96',C.lip)+CAP(366,284,NOTE,C.cz,'text-anchor="end" font-size="8"')},
+ validado(){const a=[24,36,50,63,80,98],z=[12,16,21,26,31,37],X=i=>52+i*62,Y=n=>236-n/110*160,P=v=>v.map((n,i)=>`${X(i)},${Y(n)}`).join(' ');
+  return CAP(24,34,'Agendamentos por mês · belt')+HG(52,76,362,236,4)+
+   `<polygon class="kfill" points="${X(0)},236 ${P(a)} ${X(5)},236" fill="${C.li}" opacity=".35"/>`+
+   `<polyline points="${P(z)}" fill="none" stroke="${C.cz}" stroke-width="1.6" stroke-dasharray="4 5" stroke-linecap="round"/>`+
+   z.map((n,i)=>`<circle cx="${X(i)}" cy="${Y(n)}" r="2.4" fill="${C.cz}"/>`).join('')+
+   `<polyline class="kdraw" pathLength="1" points="${P(a)}" fill="none" stroke="${C.lip}" stroke-width="1.6"/>`+
+   a.map((n,i)=>STAR(X(i),Y(n),i===5?11:6,i===5?C.lip:C.li)).join('')+
+   TS(X(5)-6,Y(98)-16,15,'validado',C.lip,'text-anchor="end"')+TS(X(5)-4,Y(37)+22,15,'do zero',C.gf,'text-anchor="end" opacity=".6"')+
+   ['mês 1','2','3','4','5','6'].map((t,i)=>CAP(X(i),258,t,C.gf,'text-anchor="middle" font-size="9"')).join('')+CAP(376,284,'curva ilustrativa',C.cz,'text-anchor="end" font-size="8"')},
  barras(){const d=[['Reels',82],['Carrossel',64],['Stories',47],['Foto',31],['Live',22]],X=i=>78+i*66,Y=n=>236-n/100*150;
   return CAP(24,34,'Alcance por formato · halo')+HG(50,86,370,236,3)+d.map(([t,n],i)=>`<line x1="${X(i)}" y1="236" x2="${X(i)}" y2="${Y(n)}" stroke="${C.pt}" stroke-width="1.2"/>`+`<circle class="kpop" cx="${X(i)}" cy="${Y(n)}" r="${8+n/8}" fill="${C.am}" style="mix-blend-mode:multiply"/>`+T(X(i),Y(n)+4,10,n,C.pt,'text-anchor="middle" font-weight="600"')+CAP(X(i),258,t,C.gf,'text-anchor="middle" font-size="9"')).join('')+CAP(366,284,NOTE,C.cz,'text-anchor="end" font-size="8"')},
  dispersao(){const d=[[1,12,9],[2,18,11],[2.5,15,8],[3,26,14],[4,30,12],[4.5,38,16],[5,36,10],[6,47,18],[7,52,13],[8,61,20]],X=a=>60+a/8.5*300,Y=b=>236-b/70*150;

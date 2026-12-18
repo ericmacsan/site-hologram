@@ -1345,6 +1345,11 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
   .bs-ag{width:auto}
   .bs-star{right:8%;top:auto;bottom:40%;width:12%}
 }
+.dd-chart.dd-kit{background:#FAF8F3;border-radius:18px;padding:0 0 18px;overflow:hidden;color:#2B2A27;box-shadow:0 30px 60px -48px rgba(17,17,16,.5)}
+.dd-kit svg{display:block;width:100%;height:auto}
+.dd-kit .dd-keys{padding:0 22px;margin-top:0;color:#6f6b63}
+.dd-kit .dd-keys .k1::before{height:0;border-top:2px solid #4B2FA8;background:none}
+.dd-kit .dd-keys .k2::before{border-top:2px dashed #B8B4AB}
 </style>
 
 <link rel="stylesheet" href="marca/kit.css">
@@ -1509,27 +1514,12 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
   </div>
 </section>
 <div class="o3-after"><div class="wrap orb-cta"><p>Quer ver esta conta com os números da sua clínica?</p><a class="btn btn-dark" href="#diagnostico"><span>Agendar diagnóstico</span><span class="chip"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div>
-<section class="sec kitband" id="painel" aria-labelledby="h-painel">
-  <div class="wrap">
-    <div class="kithead">
-      <div><p class="eyebrow">Central de Resultados</p>
-      <h2 class="h2" id="h-painel">Cada paciente, <span class="em">do contato à consulta.</span></h2></div>
-      <p class="lead">O painel mostra de onde vem cada paciente. Os números abaixo são de exemplo.</p>
-    </div>
-    <div class="kitrow">
-      <figure><svg data-kit="chart" data-c="funil" aria-label="Gráfico de exemplo: contatos, qualificados, agendados e compareceram"></svg></figure>
-      <figure><svg data-kit="chart" data-c="linha" aria-label="Gráfico de exemplo: agendados por mês"></svg></figure>
-      <figure><svg data-kit="chart" data-c="meia" aria-label="Gráfico de exemplo: meta de agendamentos do mês"></svg></figure>
-    </div>
-  </div>
-</section>
-
 <section class="sec dados" id="problema">
   <div class="wrap dd-grid">
     <div class="dd-copy">
       <p class="eyebrow">Base de dados belt</p>
       <h2 class="h2">A gente não testa com o <span class="em">dinheiro do médico.</span></h2>
-      <p class="lead">Temos uma base de dados com milhares de consultórios. Sabemos o que já funciona em cada nicho, da cirurgia plástica à harmonização facial, e replicamos o que dá resultado.</p>
+      <p class="lead">Bagagem comprovada em campanhas que performam. Sabemos o que já funciona em cada nicho, da cirurgia plástica à harmonização facial, e replicamos o que dá resultado.</p>
       <p class="dd-punch">Você não paga para descobrir o que funciona. Você paga para escalar o que já está validado.</p>
       <ul class="dd-list">
         <li>Estratégias validadas por nicho de atuação</li>
@@ -1537,22 +1527,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
         <li>Decisões guiadas por dados reais, não por achismo</li>
       </ul>
     </div>
-    <figure class="dd-chart rv" aria-label="Gráfico ilustrativo: a curva que parte do que já foi validado cresce mais rápido que a curva que testa do zero">
-      <figcaption class="dd-top"><span>Agendamentos por mês</span><small>Curva ilustrativa</small></figcaption>
-      <svg viewBox="0 0 520 300" role="img" aria-hidden="true">
-        <defs>
-          <linearGradient id="ddL" x1="0" x2="1"><stop offset="0" stop-color="#9c80f5"/><stop offset=".55" stop-color="#7c5ce6"/><stop offset="1" stop-color="#5b3fc4"/></linearGradient>
-          <linearGradient id="ddA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c5ce6" stop-opacity=".45"/><stop offset="1" stop-color="#7c5ce6" stop-opacity="0"/></linearGradient>
-        </defs>
-        <g class="dd-grid-l" stroke="rgba(255,255,255,.08)" stroke-width="1"><line x1="20" x2="500" y1="60" y2="60"/><line x1="20" x2="500" y1="120" y2="120"/><line x1="20" x2="500" y1="180" y2="180"/><line x1="20" x2="500" y1="240" y2="240"/></g>
-        <path class="dd-area" d="M20 222 C 90 206, 140 170, 196 150 S 300 104, 356 84 S 450 44, 500 34 L500 252 L20 252 Z" fill="url(#ddA)"/>
-        <path class="dd-zero" d="M20 236 C 100 238, 160 226, 220 222 S 330 206, 380 196 S 460 182, 500 176" fill="none" stroke="rgba(255,255,255,.38)" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round"/>
-        <path class="dd-line" pathLength="1" d="M20 222 C 90 206, 140 170, 196 150 S 300 104, 356 84 S 450 44, 500 34" fill="none" stroke="url(#ddL)" stroke-width="3.5" stroke-linecap="round"/>
-        <circle class="dd-dot" cx="500" cy="34" r="7" fill="#5b3fc4" stroke="#111110" stroke-width="3"/>
-        <g class="dd-x" fill="rgba(255,255,255,.5)" font-size="12"><text x="20" y="282">Mês 1</text><text x="108" y="282">2</text><text x="200" y="282">3</text><text x="292" y="282">4</text><text x="384" y="282">5</text><text x="476" y="282">6</text></g>
-      </svg>
-      <div class="dd-keys"><span class="k1">Partindo do que já foi validado</span><span class="k2">Testando do zero</span></div>
-    </figure>
+    <figure class="dd-chart dd-kit rv" aria-label="Gráfico ilustrativo: a curva que parte do que já foi validado cresce mais rápido que a curva que testa do zero"><svg data-kit="chart" data-c="validado" aria-hidden="true"></svg><div class="dd-keys"><span class="k1">Partindo do que já foi validado</span><span class="k2">Testando do zero</span></div></figure>
   </div>
 </section>
 <section class="sec alt" id="solucoes">
@@ -1877,7 +1852,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
     <div class="caso-grid">
       <div class="caso-txt">
         <p class="eyebrow">Caso aplicado · rede de clínicas</p>
-        <h2 class="h2">O tamanho muda. <span class="em">Os vazamentos, não.</span></h2>
+        <h2 class="h2">O tamanho muda. <span class="em">As perdas, não.</span></h2>
         <p class="lead">A rede cresceu para 8 unidades e a operação não acompanhou. Veja o que encontramos no diagnóstico e o plano que montamos para o negócio.</p>
       </div>
       <dl class="caso-nums">
@@ -2009,7 +1984,7 @@ body{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
         <a class="logo" href="#topo"><img src="marca/logos/belt-logo-preto.svg" alt="belt"><small>por hologram</small></a>
         <p class="src-list">Fontes: Conselho Federal de Medicina, Resolução 2.336/2023 · Lei Geral de Proteção de Dados (Lei 13.709/2018). Telas e números da simulação são exemplos. Os números do caso aplicado foram informados pela rede no diagnóstico (setembro de 2026).</p>
       </div>
-      <div class="foot-fam"><a href="index.html"><img src="marca/logos/hologram-assinatura-preto.svg" alt="hologram"></a><span><a href="halo.html">halo · Branding</a><a href="belt.html" aria-current="page">belt · Vendas + Marketing</a><a href="one.html">One · Tudo em um</a></span><p style="margin:0">© 2026 belt · por hologram</p></div>
+      <div class="foot-fam"><a href="index.html"><img src="marca/logos/hologram-assinatura-preto.svg" alt="hologram"></a><span><a href="halo.html">halo · Social media</a><a href="belt.html" aria-current="page">belt · Vendas + Marketing</a><a href="one.html">One · Tudo em um</a></span><p style="margin:0">© 2026 belt · por hologram</p></div>
     </div>
   </div>
 </footer>

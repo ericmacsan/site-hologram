@@ -392,3 +392,6 @@ h1,h2,h3,h4{margin:0;font-weight:400;text-wrap:balance}
 .pc img[src*="chaves-identidade"]{object-position:50% 8%}
 @media (max-width:900px){.pc.a.grid{left:6%;width:88%;top:14%;grid-template-columns:repeat(2,1fr)}.pc.a.grid img:last-child{grid-column:1/-1;width:50%;justify-self:center}}
 .pc img[src*="mc-campanha"]{object-position:50% 72%}
+
+.pc img[src*="mc-carreata"]{object-position:50% 42%}
+.pc img[src*="mc-bandeiras"]{object-position:45% 40%}
